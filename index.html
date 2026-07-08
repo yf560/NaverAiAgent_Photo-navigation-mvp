@@ -42,7 +42,7 @@
 
       .hero {
         display: grid;
-        grid-template-columns: minmax(0, 1.2fr) minmax(300px, 0.8fr);
+        grid-template-columns: 1fr;
         gap: 22px;
         align-items: stretch;
         margin-bottom: 22px;
@@ -58,7 +58,7 @@
       }
 
       .hero-copy {
-        padding: 32px;
+        padding: 34px 32px;
       }
 
       .eyebrow {
@@ -79,6 +79,7 @@
       }
 
       h1,
+      .hero-subtitle,
       h2,
       h3 {
         margin: 0;
@@ -88,7 +89,6 @@
       h1 {
         font-size: clamp(32px, 5vw, 56px);
         line-height: 1.08;
-        max-width: 850px;
       }
 
       h2 {
@@ -101,15 +101,19 @@
         margin-bottom: 8px;
       }
 
+      .hero-subtitle {
+        font-size: 27px;
+        margin-bottom: 8px;
+      }
+
       p {
         margin: 0;
       }
 
       .lead {
-        margin-top: 18px;
+        margin-top: 30px;
         color: var(--muted);
-        font-size: 18px;
-        max-width: 720px;
+        font-size: 24px;
       }
 
       .hero-tags {
@@ -542,7 +546,7 @@
       }
 
       .screen-body {
-        padding: 13px;
+        padding: 9px;
       }
 
       .caption {
@@ -574,48 +578,20 @@
       <section class="hero">
         <div class="hero-copy">
           <div class="eyebrow"><span class="dot"></span> Naver Maps 기반 Photo Navigation MVP</div>
-          <h1>지도에서 구도를 고르고, 오버레이로 맞춰 찍는 포토 내비게이션</h1>
+          <h1>포토 네비게이션<br /></h1>
+          <div class="hero-subtitle"><strong>SNS에서 본 그 구도, 지도에서 찾아 찍자</strong></div>
           <p class="lead">
-            목표는 AI 카메라가 아니라, 사용자가 원하는 사진을 찍을 수 있도록
-            <strong>장소, 촬영 지점, 프레임, 배경 윤곽, 결과 비교</strong>를 하나의 흐름으로 연결하는 것입니다.
+          지도에서 포토스팟과 프레임을 고르면, 
+          예시 사진과 배경 윤곽 오버레이를 따라 원하는 구도의 사진을 쉽게 찍을 수 있도록 안내합니다.<br /><br />
           </p>
           <div class="hero-tags">
             <span class="tag strong">#포토내비게이션</span>
             <span class="tag">#지도기반촬영</span>
             <span class="tag">#포토스팟추천</span>
-            <span class="tag">#커플프레임</span>
             <span class="tag">#배경윤곽오버레이</span>
             <span class="tag">#4주MVP</span>
           </div>
         </div>
-
-        <aside class="phone-panel" aria-label="지도 기반 포토스팟 예시">
-          <div class="phone">
-            <div class="phone-screen">
-              <div class="map"></div>
-              <span class="map-label" style="left: 34px; top: 86px">두류공원</span>
-              <span class="map-label" style="right: 24px; top: 138px">2.28 자유광장</span>
-              <span class="map-label" style="left: 72px; top: 220px">대구 야외음악당</span>
-              <span class="pin" style="left: 118px; top: 184px"></span>
-              <div class="bottom-card">
-                <div class="card-row">
-                  <div class="thumb" aria-hidden="true"></div>
-                  <div>
-                    <div class="mini-title">잔디광장 커플샷</div>
-                    <div class="mini-sub">무대 배경 + 브이 포즈 · 120m</div>
-                    <div class="bottom-actions">
-                      <span class="tag">초보 추천</span>
-                      <span class="tag">노을</span>
-                    </div>
-                  </div>
-                </div>
-                <div class="bottom-actions">
-                  <span class="button" style="width: 100%">프레임 고르기</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </aside>
       </section>
 
       <section class="section">
@@ -644,27 +620,59 @@
 
       <section class="section">
         <h2>핵심 사용자 플로우</h2>
-        <div class="flow">
-          <div class="flow-step">
-            <div class="step-number">1</div>
-            <h3>지도에서 스팟 선택</h3>
-            <p class="muted">네이버 지도 위에 직접 등록한 포토스팟 마커를 표시합니다.</p>
-          </div>
-          <div class="flow-step">
-            <div class="step-number">2</div>
-            <h3>프레임 선택</h3>
-            <p class="muted">같은 장소 안에서 브이 셀카, 무대 배경 투샷, 노을 실루엣 등을 고릅니다.</p>
-          </div>
-          <div class="flow-step">
-            <div class="step-number">3</div>
-            <h3>오버레이 촬영</h3>
-            <p class="muted">인물 위치와 뒤 배경 건물 윤곽을 함께 맞춘 뒤 촬영합니다.</p>
-          </div>
-          <div class="flow-step">
-            <div class="step-number">4</div>
-            <h3>결과 비교</h3>
-            <p class="muted">예시 사진과 내 사진을 비교하고 간단한 피드백을 제공합니다.</p>
-          </div>
+
+         <div class="screen-strip">
+          <article class="screen-card">
+            <div class="screen-top">
+              <span class="pin" style="left: 45%; top: 46px"></span>
+            </div>
+            <div class="screen-body">
+              <div class="step-number">1</div>
+              <h3>지도에서 스팟 선택</h3>
+              <p class="muted">네이버 지도 위에 표시된 포토 스팟 마커를 선택합니다.</p>
+            </div>
+          </article>
+
+          <article class="screen-card">
+            <div class="screen-top">
+              <div class="stage"></div>
+              <div class="person one"></div>
+              <div class="person two"></div>
+            </div>
+            <div class="screen-body">
+              <div class="step-number">2</div>
+              <h3>프레임 선택</h3>
+              <p class="muted">같은 장소 안에서 브이 셀카, 무대 배경 투샷, 손잡고 전신, 노을 실루엣등을 고릅니다.</p>
+            </div>
+          </article>
+
+          <article class="screen-card">
+            <div class="screen-top">
+              <div class="stage"></div>
+              <div class="overlay-line"></div>
+              <div class="person one"></div>
+              <div class="person two"></div>
+            </div>
+            <div class="screen-body">
+              <div class="step-number">3</div>
+              <h3>오버레이 촬영</h3>
+              <p class="muted">인물 위치와 뒤 배경 스팟의 특징 윤곽을 함께 맞춘 뒤 촬영합니다.</p>
+            </div>
+          </article>
+
+          <article class="screen-card">
+            <div class="screen-top">
+              <div class="stage"></div>
+              <div class="person one"></div>
+              <div class="person two"></div>
+              <div style="position:absolute;right:14px;top:14px;padding:6px 8px;border-radius:10px;background:white;color:#0c7548;font-weight:850;">84점</div>
+            </div>
+            <div class="screen-body">
+              <div class="step-number">4</div>
+              <h3>결과 비교</h3>
+              <p class="muted">예시 사진과 내 사진을 비교하고 간단한 피드백을 제공합니다.</p>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -694,7 +702,7 @@
           <article class="card blue">
             <span class="priority">운영</span>
             <h3>데이터 등록</h3>
-            <p class="muted">초기에는 seed 데이터로 충분하고, 이후 관리자 화면으로 확장합니다.</p>
+            <p class="muted">초기에는 seed 데이터로 충분하고, 이후 관리자 권한으로 확장.</p>
           </article>
           <article class="card yellow">
             <span class="priority">선택 AI</span>
@@ -704,57 +712,7 @@
         </div>
       </section>
 
-      <section class="section">
-        <h2>화면 구성</h2>
-        <div class="screen-strip">
-          <article class="screen-card">
-            <div class="screen-top">
-              <span class="pin" style="left: 45%; top: 46px"></span>
-            </div>
-            <div class="screen-body">
-              <h3>지도 선택</h3>
-              <p class="muted">대구 야외음악당, 네이버 1784 주변 포토스팟을 마커로 표시.</p>
-            </div>
-          </article>
-          <article class="screen-card">
-            <div class="screen-top">
-              <div class="stage"></div>
-              <div class="person one"></div>
-              <div class="person two"></div>
-            </div>
-            <div class="screen-body">
-              <h3>커플 프레임</h3>
-              <p class="muted">브이 셀카, 무대 배경 투샷, 손잡고 전신, 노을 실루엣.</p>
-            </div>
-          </article>
-          <article class="screen-card">
-            <div class="screen-top">
-              <div class="stage"></div>
-              <div class="overlay-line"></div>
-              <div class="person one"></div>
-              <div class="person two"></div>
-            </div>
-            <div class="screen-body">
-              <h3>오버레이 촬영</h3>
-              <p class="muted">무대 지붕선, 수평선, 얼굴 위치, 인물 실루엣을 동시에 안내.</p>
-            </div>
-          </article>
-          <article class="screen-card">
-            <div class="screen-top">
-              <div class="stage"></div>
-              <div class="person one"></div>
-              <div class="person two"></div>
-              <div style="position:absolute;right:14px;top:14px;padding:6px 8px;border-radius:10px;background:white;color:#0c7548;font-weight:850;">84점</div>
-            </div>
-            <div class="screen-body">
-              <h3>결과 비교</h3>
-              <p class="muted">예시와 내 사진을 나란히 비교하고 짧은 개선 피드백 제공.</p>
-            </div>
-          </article>
-        </div>
-        <p class="caption">핵심 시연 화면은 2번 프레임 선택과 3번 오버레이 촬영입니다.</p>
-      </section>
-
+  
       <section class="section">
         <h2>해시태그 전략</h2>
         <p class="muted" style="margin-bottom: 14px">
@@ -930,10 +888,10 @@ create table captures (
           </article>
         </div>
         <div class="card green" style="margin-top: 14px">
-          <h3>추천 MVP 데이터량</h3>
+          <h3>MVP용 데이터량</h3>
           <p class="muted">
-            <code>places</code> 7개, <code>photo_spots</code> 10~12개,
-            <code>shot_frames</code> 25~35개 정도면 발표 시연에 충분합니다.
+            발표 시연에 맞춰 <code>places</code> 4~7개, <code>photo_spots</code> 10~12개,
+            <code>shot_frames</code> 15~20개 준비 예정입니다.
           </p>
         </div>
       </section>
@@ -944,8 +902,7 @@ create table captures (
           <article class="card green">
             <h3>초기 운영</h3>
             <p class="muted">
-              팀이 직접 대구 야외음악당과 네이버 1784 주변의 대표 스팟을 등록합니다.
-              발표용으로는 품질 좋은 10개 프레임이 많은 장소보다 낫습니다.
+              직접 대구와 네이버 1784 주변의 대표 사진 스팟을 등록합니다.
             </p>
           </article>
           <article class="card blue">
@@ -1006,17 +963,17 @@ create table captures (
         <h2>검증 지표</h2>
         <div class="grid cols-4">
           <article class="card metric">
-            <strong>3분</strong>
+            <strong>N분</strong>
             <h3>첫 촬영까지</h3>
             <p class="muted">스팟 선택부터 첫 사진 촬영까지 걸리는 시간.</p>
           </article>
           <article class="card metric">
-            <strong>70%</strong>
+            <strong>N%</strong>
             <h3>재촬영 의향</h3>
             <p class="muted">오버레이가 다시 찍고 싶게 만드는지 확인.</p>
           </article>
           <article class="card metric">
-            <strong>4/5</strong>
+            <strong>n/N</strong>
             <h3>구도 이해도</h3>
             <p class="muted">어디에 서고 무엇을 맞춰야 하는지 이해했는지.</p>
           </article>
