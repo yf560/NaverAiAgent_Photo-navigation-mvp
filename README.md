@@ -1,4 +1,4 @@
-# Photo Navigation MVP
+# NaverAiAgent Photo Navigation MVP
 
 Naver Maps-based photo navigation MVP planning document.
 
