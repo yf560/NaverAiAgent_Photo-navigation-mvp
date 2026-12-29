@@ -1,6 +1,6 @@
 [한국어](README.md) · **English**
 
-# PhotoNav · Finding the camera position
+# PhotoNav (Redesign planned) · Finding the camera position
 
 **The map says you have arrived at the concert hall. Where did the photographer stand?**
 
