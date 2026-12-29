@@ -1,14 +1,20 @@
-# 포토 내비게이션 · 네이버 지도 기반 MVP
+**한국어** · [English](README.en.md)
 
-지도에서 명소를 찾아 도착해도 예시 사진과 같은 구도가 나오는 위치는 다시 찾아야 합니다. PhotoNav는 **사진을 찍고 싶은 장소와 카메라를 들고 서야 할 지점**을 구분해 길찾기를 설계한 프로젝트입니다.
+# PhotoNav · 사진으로 찾는 촬영 지점
 
-[클릭형 데모](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/prototype/) · [기획서](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/)
+**대구 야외음악당에 도착했다. 그런데 이 사진은 어디서 찍었지?**
+
+같은 광장에서도 카메라를 든 위치와 높이에 따라 무대 지붕선이 달라집니다. PhotoNav는 장소를 찾은 다음, 원하는 사진을 골라 화면 속 윤곽선에 배경과 인물을 맞춰보는 과정을 연결합니다.
+
+![촬영 지점 지도, 무대 배경 투샷 선택, 두 사람의 위치와 지붕선 안내](docs/showcase/flow-ko.png)
+
+*[클릭형 데모](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/prototype/)의 모의 카메라 화면입니다. [기획서](https://yf560.github.io/NaverAiAgent_Photo-navigation-mvp/)*
 
 ## 사진 선택에서 길찾기까지
 
 1. 장소별 예시 사진과 추천 시간대를 함께 보며 원하는 장면을 고릅니다.
 2. 해시태그로 촬영 구도를 좁히고 프레임을 선택합니다.
-3. 선택한 사진을 기준으로 촬영 지점까지 이동하는 안내를 확인합니다.
+3. 촬영 화면에서 무대 지붕선과 두 사람의 얼굴 위치를 안내선에 맞춥니다.
 
 ## 기획서 개편
 
