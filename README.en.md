@@ -4,9 +4,9 @@
 
 ![Two-person outline from the Daegu Modern History Museum reference and a comparison shot](docs/showcase/museum-en.png)
 
-**“Can you take one like this?” Someone hands you a phone. Where do you stand?**
+**“Can you take one like this?” For anyone who freezes when a friend hands them a phone.**
 
-PhotoNav is designed to turn a favorite photo, such as a travel creator’s post, into an outline over the camera view. Even a first-time photographer can line up the people in the frame, adjust the distance and angle, then compare the shot with the original before trying again.
+Even with a reference photo, it can be hard to tell how far to step back or how much background to include. PhotoNav turns the people in that photo into outlines over the camera view. Line up your friend’s face and feet, take the shot, then compare it with the original before trying again.
 
 *The two-person outline and 77.9% similarity score come from one pair of AI-generated examples. The redesign will first be tested on full-body portraits of one person.*
 
