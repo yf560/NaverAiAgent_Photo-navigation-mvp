@@ -2,11 +2,13 @@
 
 # PhotoNav (Redesign planned) · Finding the camera position
 
-![PhotoNav · AI concept for finding a spot and framing a portrait](docs/showcase/photonav.png)
+![Two-person outline from the Daegu Modern History Museum reference and a comparison shot](docs/showcase/museum-en.png)
 
-**The map says you have arrived at the concert hall. Where did the photographer stand?**
+**Same building, different shot. Why do the two people look smaller?**
 
-At the same plaza, changing the camera position changes where the roof falls in the frame. PhotoNav takes the visitor from a map pin to a reference shot, then helps line up the background and the people in it.
+PhotoNav turns a reference pose into a transparent guide. In the comparison shot, the pair stand to the right of the outline and their feet sit above it. The photographer can use those differences to adjust distance and framing.
+
+*The project used these AI sample images and the original transparent guide to study framing at Daegu Modern History Museum. The interactive demo below uses a separate concert hall scene.*
 
 ### Current prototype
 
