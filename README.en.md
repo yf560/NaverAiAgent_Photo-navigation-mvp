@@ -2,9 +2,13 @@
 
 # PhotoNav (Redesign planned) · Finding the camera position
 
+![PhotoNav · AI concept for finding a spot and framing a portrait](docs/showcase/photonav.png)
+
 **The map says you have arrived at the concert hall. Where did the photographer stand?**
 
 At the same plaza, changing the camera position changes where the roof falls in the frame. PhotoNav takes the visitor from a map pin to a reference shot, then helps line up the background and the people in it.
+
+### Current prototype
 
 ![Map, reference shot and two-person outline](docs/showcase/flow-en.png)
 
