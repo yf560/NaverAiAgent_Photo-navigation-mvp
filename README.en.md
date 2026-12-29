@@ -1,10 +1,10 @@
 [한국어](README.md) · **English**
 
-# PhotoNav (Redesign planned) · Turn a favorite photo into a framing guide
+# PhotoNav (Redesign planned) · Photo framing guide
+
+**“Can you take one like this?” How can a beginner match the shot?**
 
 ![Two-person outline from the Daegu Modern History Museum reference and a comparison shot](docs/showcase/museum-en.png)
-
-**“Can you take one like this?” For anyone who freezes when a friend hands them a phone.**
 
 Even with a reference photo, it can be hard to tell how far to step back or how much background to include. PhotoNav turns the people in that photo into outlines over the camera view. Line up your friend’s face and feet, take the shot, then compare it with the original before trying again.
 
